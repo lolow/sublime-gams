@@ -11,6 +11,8 @@ class GamsSwitchCommand(sublime_plugin.TextCommand):
 	def run(self, edit):
 		# source file's path
 		source      = self.view.file_name()
+		if not source:
+			return
 		source_path = os.path.dirname(source)
 		
 		# file path and extension
